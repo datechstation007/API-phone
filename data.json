@@ -1,0 +1,32 @@
+[
+    {
+        "id":1,
+        "img":"https://i.pinimg.com/736x/ea/99/81/ea99810744a9257d8cf09d4214ac5c27.jpg",
+        "price":"699$",
+        "name": "Samsung Galaxy S24 Ultra"
+    },
+    {
+        "id":2,
+        "img":"https://i.pinimg.com/736x/d8/e6/9f/d8e69f9b36b7a2cf0a3add6d0d83498a.jpg",
+        "price":"999$",
+        "name":"Samsung Galaxy S25 Ultra"
+    },
+    {
+        "id":3,
+        "img":"https://i.pinimg.com/736x/31/45/65/3145659769735821d55caabffb966003.jpg",
+        "price":"599$",
+        "name":"Samsung Galaxy Z Flip 5"
+    },
+    {
+        "id":4,
+        "img":"https://i.pinimg.com/1200x/82/95/51/82955150bf508bc7177a9c1ef66c5cba.jpg",
+        "price":"659$",
+        "name":"Samsung Galaxy Z Fold 5"
+    }, 
+    {
+        "id":5,
+        "img":"https://i.pinimg.com/1200x/d6/a4/f4/d6a4f42bcabbc3ccf667c69fed87c556.jpg",
+        "price":"889$",
+        "name":"Samsung Galaxy Z Fold 7"
+    }
+]
